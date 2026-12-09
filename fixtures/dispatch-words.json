@@ -1,0 +1,94 @@
+{
+  "stations": [
+    {
+      "code": "RIVER",
+      "name": "江堤变电站",
+      "district": "南岸"
+    },
+    {
+      "code": "RIDGE",
+      "name": "山梁变电站",
+      "district": "北坡"
+    }
+  ],
+  "equipment": [
+    {
+      "code": "R-12",
+      "station": "RIVER",
+      "circuit": "江堤十二线",
+      "voltage": 10
+    },
+    {
+      "code": "R-13",
+      "station": "RIVER",
+      "circuit": "江堤十三线",
+      "voltage": 10
+    },
+    {
+      "code": "N-12",
+      "station": "RIDGE",
+      "circuit": "北坡十二线",
+      "voltage": 10
+    }
+  ],
+  "phrases": [
+    [
+      "twelve",
+      "equipment",
+      "R-12",
+      "RIVER"
+    ],
+    [
+      "twelve north",
+      "equipment",
+      "N-12",
+      "RIDGE"
+    ],
+    [
+      "thirteen",
+      "equipment",
+      "R-13",
+      "RIVER"
+    ],
+    [
+      "cut",
+      "action",
+      "deenergize",
+      null
+    ],
+    [
+      "restore",
+      "action",
+      "energize",
+      null
+    ],
+    [
+      "check",
+      "action",
+      "inspect",
+      null
+    ],
+    [
+      "never",
+      "negation",
+      "deny",
+      null
+    ],
+    [
+      "at cabinet",
+      "modifier",
+      "onsite",
+      null
+    ]
+  ],
+  "sample": {
+    "station": "RIVER",
+    "utterance": "please cut twelve at cabinet",
+    "dispatcher": "greta",
+    "reference": "WK-18"
+  },
+  "dirty": {
+    "station": "RIVER",
+    "utterance": "never cut twelve, check thirteen unknown"
+  }
+}
